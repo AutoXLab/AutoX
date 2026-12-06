@@ -1,6 +1,6 @@
 <div align="center">
 
-<a href="#"><img src="images/banner.jpg" alt="AutoX" width="100%"></a>
+<a href="#"><img src="assets/images/banner.jpg" alt="AutoX" width="100%"></a>
 
 [![Surum](https://img.shields.io/github/v/release/AutoXLab/AutoX?style=for-the-badge&label=SÜRÜM&color=2563eb)](https://github.com/AutoXLab/AutoX/releases/latest)
 [![Indirme](https://img.shields.io/github/downloads/AutoXLab/AutoX/total?style=for-the-badge&label=İNDİRME&color=16a34a)](https://github.com/AutoXLab/AutoX/releases)
