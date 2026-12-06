@@ -2,5 +2,5 @@
     "version": "2.3",
     "message": "Yeni AutoX sürümü yayınlandı!",
     "url": "https://github.com/AutoXLab/AutoX/releases/latest",
-    "required": false
+    "required": true
 }
