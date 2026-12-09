@@ -6,7 +6,7 @@
 [![İndirme](https://img.shields.io/github/downloads/AutoXLab/AutoX/total?style=for-the-badge&label=İNDİRME&color=16a34a)](https://github.com/AutoXLab/AutoX/releases)
 [![Ücretsiz](https://img.shields.io/badge/KULLANIM-TAMAMEN%20ÜCRETSİZ-0891b2?style=for-the-badge)](#)
 
-# AutoX
+# AutoX – Android 15, 16 ve 17 Uyumlu Android Auto APK
 
 ### Android Auto için Ücretsiz Müzik ve Medya Oynatıcı
 
