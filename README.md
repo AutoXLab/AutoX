@@ -1,22 +1,19 @@
  <div align="center">
 
-<a href="#"><img src="assets/images/banner.jpg" alt="AutoX" width="100%"></a>
+<a href="#"><img src="assets/images/banner.jpg" alt="AutoX Android Auto Müzik ve Medya Oynatıcı" width="100%"></a>
 
 [![Sürüm](https://img.shields.io/github/v/release/AutoXLab/AutoX?style=for-the-badge&label=SÜRÜM&color=2563eb)](https://github.com/AutoXLab/AutoX/releases/latest)
 [![İndirme](https://img.shields.io/github/downloads/AutoXLab/AutoX/total?style=for-the-badge&label=İNDİRME&color=16a34a)](https://github.com/AutoXLab/AutoX/releases)
 [![Ücretsiz](https://img.shields.io/badge/KULLANIM-TAMAMEN%20ÜCRETSİZ-0891b2?style=for-the-badge)](#)
 
-</div>
-
-<div align="center">
-
 # AutoX
 
-### Android Auto için yeni nesil müzik deneyimi
+### Android Auto için Ücretsiz Müzik ve Medya Oynatıcı
 
-Android Auto için geliştirilen ücretsiz, modern ve bağımsız müzik ve medya oynatıcısı.
+Android Auto için geliştirilen ücretsiz, modern ve bağımsız medya oynatıcı. Android 13 ve üzeri cihazlar için tasarlanmıştır.
 
 [![Platform](https://img.shields.io/badge/Platform-Android%20Auto-4285F4?style=for-the-badge&logo=androidauto)](#)
+[![Android](https://img.shields.io/badge/Android-13%2B-3DDC84?style=for-the-badge&logo=android)](#)
 [![Price](https://img.shields.io/badge/Kullanım-Ücretsiz-22C55E?style=for-the-badge)](#)
 
 [![Download](https://img.shields.io/badge/APK-Güncel%20Sürümü%20İndir-2563EB?style=for-the-badge&logo=android)](https://github.com/AutoXLab/AutoX/releases/latest)
@@ -28,9 +25,19 @@ Android Auto için geliştirilen ücretsiz, modern ve bağımsız müzik ve medy
 
 ## AutoX Hakkında
 
-AutoX, araç içi müzik deneyimini daha modern, kişiselleştirilebilir ve kullanıcı dostu hale getirmek için geliştirilmiştir.
+AutoX, Android Auto için geliştirilmiş ücretsiz bir müzik ve medya oynatıcı uygulamasıdır. Android telefonlar üzerinden araç ekranında modern, kolay kullanılabilir ve kişiselleştirilebilir bir medya deneyimi sunar.
 
-Tamamen ücretsizdir. Herhangi bir abonelik, üyelik veya kullanıcı hesabı gerektirmez.
+Android Auto müzik oynatıcı veya araç içi medya uygulaması arayan kullanıcılar için tasarlanan AutoX; müzik arama, sesli arama, oynatma listeleri, son dinlenenler ve arka planda oynatma gibi özellikleri bir araya getirir.
+
+AutoX tamamen ücretsizdir. Herhangi bir abonelik, üyelik veya kullanıcı hesabı gerektirmez.
+
+## Android Sürüm Uyumluluğu
+
+AutoX'in minimum sistem gereksinimi Android 13'tür.
+
+Android 13 ve üzeri sürümler için geliştirilen uygulama, Android 15, Android 16 ve Android 17 kullanan cihazlarda da kullanılmak üzere tasarlanmıştır. Gerçek kullanım uyumluluğu cihaz üreticisine, Android Auto sürümüne ve sistem yapılandırmasına bağlı olabilir.
+
+**Android Auto APK, Android 15 APK, Android 16 APK veya Android 17 APK arıyorsanız AutoX'i inceleyebilirsiniz.**
 
 ## Özellikler
 
@@ -71,9 +78,9 @@ Bu işlem, ekranda birden fazla kaydırılabilir alan bulunduğunda da tek bir k
 
 ## İndirme ve Güncelleme
 
-AutoX'in güncel sürümüne ve sürüm notlarına aşağıdaki bağlantıdan ulaşabilirsiniz.
+AutoX'in güncel Android Auto APK dosyasına ve sürüm notlarına aşağıdaki bağlantıdan ulaşabilirsiniz.
 
-[**Güncel sürümü indir**](https://github.com/AutoXLab/AutoX/releases/latest)
+[**AutoX Güncel APK Sürümünü İndir**](https://github.com/AutoXLab/AutoX/releases/latest)
 
 Yeni sürümler ve güncellemeler hakkında bilgilendirme uygulama içerisinden yapılır. Ayrıca GitHub Releases sayfasından sürüm notlarını takip edebilirsiniz.
 
@@ -82,6 +89,10 @@ Yeni sürümler ve güncellemeler hakkında bilgilendirme uygulama içerisinden 
 **AutoX ücretsiz mi?**
 
 Evet. AutoX tamamen ücretsizdir.
+
+**Android 15, 16 ve 17 ile kullanılabilir mi?**
+
+AutoX, Android 13 ve üzeri sürümler için geliştirilmiştir. Android 15, 16 ve 17 kullanan cihazlarda uyumluluk cihaz ve sistem yapılandırmasına bağlıdır.
 
 **Kullanmak için hesap oluşturmam gerekiyor mu?**
 
@@ -93,7 +104,7 @@ Hayır. AutoX'te abonelik veya ücretli kullanım bulunmaz.
 
 **Güncellemeleri nereden indirebilirim?**
 
-En güncel sürüme GitHub Releases sayfasından ulaşabilirsiniz.
+En güncel APK dosyasına GitHub Releases sayfasından ulaşabilirsiniz.
 
 ## Gizlilik
 
