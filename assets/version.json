@@ -1,6 +1,6 @@
 {
-  "version": "2-Rev1",
-  "minVersion": "2-Rev1",
+  "version": "2.0",
+  "minVersion": "2.0",
   "message": "AutoX V2 yayında! 🎉\n\n• Yenilenen modern arayüz\n• Geliştirilmiş oynatma motoru\n• Performans ve kararlılık iyileştirmeleri\n• Yeni kurulum ve güncelleme sistemi\n• Geliştirilmiş Shizuku desteği\n• Sürüş güvenliği düzenlemeleri\n\nKeyifli dinlemeler, güvenli sürüşler!",
   "url": "https://github.com/AutoXLab/AutoX/releases/latest",
   "maintenance": false
