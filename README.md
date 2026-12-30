@@ -1,18 +1,18 @@
 <div align="center">
 
-<img src="assets/images/banner.jpg" alt="AutoX Android Auto Müzik ve Medya Oynatıcı" width="100%">
+<img src="assets/images/banner.jpg" alt="AutoX müzik oynatıcı, AutoX Metrik yolculuk ekranı ve telefon arayüzü" width="100%">
 
-[![Sürüm](https://img.shields.io/github/v/release/AutoXLab/AutoX?style=for-the-badge&label=SÜRÜM&color=2563eb)](https://github.com/AutoXLab/AutoX/releases/latest)
-[![İndirme](https://img.shields.io/github/downloads/AutoXLab/AutoX/total?style=for-the-badge&label=İNDİRME&color=16a34a)](https://github.com/AutoXLab/AutoX/releases)
+[![Sürüm](https://img.shields.io/github/v/release/AutoXLab/AutoX?style=for-the-badge&label=S%C3%9CR%C3%9CM&color=2563eb)](https://github.com/AutoXLab/AutoX/releases/latest)
+[![İndirme](https://img.shields.io/github/downloads/AutoXLab/AutoX/total?style=for-the-badge&label=%C4%B0ND%C4%B0RME&color=16a34a)](https://github.com/AutoXLab/AutoX/releases)
 ![Android](https://img.shields.io/badge/Android-13%2B-3DDC84?style=for-the-badge&logo=android)
 
 # AutoX – Android Auto Müzik ve Medya Oynatıcı
 
 **Müziğin keyfini çıkar. Yolculuğuna odaklan.**
 
-Android Auto için geliştirilen modern, bağımsız ve tamamen ücretsiz medya oynatıcı.
+Android Auto ve Android telefonlar için bağımsız ve tamamen ücretsiz medya oynatıcı.
 
-[![Download](https://img.shields.io/badge/APK-Güncel%20Sürümü%20İndir-2563EB?style=for-the-badge&logo=android)](https://github.com/AutoXLab/AutoX/releases/latest)
+[![Güncel sürümü indir](https://img.shields.io/badge/APK-G%C3%BCncel%20S%C3%BCr%C3%BCm%C3%BC%20%C4%B0ndir-2563EB?style=for-the-badge&logo=android)](https://github.com/AutoXLab/AutoX/releases/latest)
 [![Telegram](https://img.shields.io/badge/Telegram-AutoXLab-26A5E4?style=for-the-badge&logo=telegram)](https://t.me/AutoXLab)
 
 </div>
@@ -21,59 +21,52 @@ Android Auto için geliştirilen modern, bağımsız ve tamamen ücretsiz medya 
 
 ## AutoX Hakkında
 
-AutoX, Android Auto ve Android telefonlar için geliştirilen, müzik deneyimini daha sade, akıcı ve kişiselleştirilebilir hale getirmeyi amaçlayan bağımsız bir medya oynatıcıdır.
+AutoX ile telefonunuzda ve aracınızda müzik dinleyebilir, AutoX Metrik ile yolculuğunuzu takip edebilir ve park halindeyken Android Auto ekranında video izleyebilirsiniz.
 
-Modern arayüzü, gelişmiş oynatma altyapısı ve akıllı kurulum sistemiyle telefonunuzda ve aracınızda kesintisiz bir müzik deneyimi sunmayı hedefler.
-
-AutoX tamamen ücretsizdir. Abonelik, üyelik veya kullanıcı hesabı gerektirmez.
+AutoX üyelik, abonelik veya kullanıcı hesabı gerektirmez.
 
 ## Öne Çıkan Özellikler
 
-- Modern ve minimalist kullanıcı arayüzü
-- Telefon ve Android Auto için bağımsız görüntüleme ayarları
-- Native ve Embed oynatma motorları
-- Otomatik oynatma motoru seçimi
-- Müzik arama, sesli arama ve gelişmiş filtreleme
-- Oynatma listeleri, arama geçmişi ve son dinlenenler
-- Arka planda müzik oynatma
+- **AutoX Metrik (Beta)** ile mesafe, yolculuk süresi, hız ve rakım takibi
+- **Park halinde video** ve araç hareket ettiğinde otomatik ses moduna geçiş
+- Telefon ve Android Auto için ayrı görünüm ve ekran koruyucu ayarları
+- Native (SABR) ve Embed oynatma motorları arasında otomatik seçim
+- Sesli arama, sonuç filtreleme ve arama geçmişi
+- Oynatma listeleri, son dinlenenler ve arka planda oynatma
 - Direksiyon medya tuşları desteği
-- Kişiselleştirilebilir oynatma ve ekran koruyucu seçenekleri
-- Shizuku destekli akıllı kurulum merkezi
-- Uygulama içi güncelleme ve APK doğrulama sistemi
+- Shizuku destekli kurulum, uygulama içi güncelleme ve APK imza doğrulaması
 
 ## Uyumluluk ve Kurulum
 
-AutoX, Android 13 ve üzeri işletim sistemleri için geliştirilmiştir. Android 15, Android 16 ve Android 17 cihazları hedefleyen uygulamanın uyumluluğu, cihaz ve sistem yapılandırmasına bağlı olarak değişebilir.
+AutoX, Android 13 ve üzeri sürümleri destekler. Uyumluluk, cihazınıza ve sistem ayarlarınıza göre değişebilir.
 
-Güncel APK dosyasını GitHub Releases sayfasından indirerek uygulama içerisindeki Android Auto kurulum merkezinin yönlendirmelerini takip edebilirsiniz.
+[Güncel APK dosyasını indirin](https://github.com/AutoXLab/AutoX/releases/latest) ve uygulamadaki Android Auto kurulum merkezinin yönlendirmelerini izleyin.
 
 ## Sürüş Güvenliği
 
-AutoX, güvenli sürüşü ön planda tutar. Android Auto üzerinde oynatma yalnızca ses moduyla sınırlandırılmıştır.
+Android Auto’da video yalnızca araç park halindeyken oynatılır. Araç hareket ettiğinde görüntü kapanır ve ses devam eder.
+
+AutoX Metrik verileri bilgilendirme amaçlıdır. Sürüş sırasında aracınızın göstergelerini esas alın.
 
 ## Gizlilik
 
-AutoX, kullanıcılarına ait kişisel verileri kendi sunucularında toplamaz veya saklamaz.
-
-Uygulama tercihleri, arama geçmişi ve oynatma listeleri cihaz üzerinde yerel olarak saklanır. Kullanılan harici hizmetlerin kendi gizlilik politikaları geçerlidir.
+AutoX, kişisel verilerinizi kendi sunucularında toplamaz veya saklamaz. Tercihleriniz, arama geçmişiniz ve oynatma listeleriniz cihazınızda saklanır. Harici hizmetlerin kendi gizlilik politikaları geçerlidir.
 
 ## Topluluk ve Destek
 
-AutoX, kullanıcı geri bildirimleriyle gelişmeye devam eden bağımsız bir projedir.
-
-- **Telegram:** [@AutoXLab](https://t.me/AutoXLab)
-- **Hata Bildirimi ve Öneriler:** [GitHub Issues](https://github.com/AutoXLab/AutoX/issues)
-- **Güncel Sürümler:** [GitHub Releases](https://github.com/AutoXLab/AutoX/releases)
+- **Telegram** · [@AutoXLab](https://t.me/AutoXLab)
+- **Hata bildirimi ve öneriler** · [GitHub Issues](https://github.com/AutoXLab/AutoX/issues)
+- **Güncel sürümler** · [GitHub Releases](https://github.com/AutoXLab/AutoX/releases)
 
 ---
 
 <div align="center">
 
-**AutoX | Android Auto Lab**
+**AutoX | AutoXLab**
 
 Bağımsız geliştirildi. Herkes için ücretsiz.
 
-AutoX, Google veya Android Auto'nun resmi bir ürünü değildir.
+AutoX, Google veya Android Auto’nun resmî bir ürünü değildir.
 
 🧡
 
